@@ -1,0 +1,7 @@
+Cantique de Jean Racine, Op.11 - G. Fauré
+Voicing: SATB (+SA/TB divisi staves); accompaniment: Organ/piano
+Edition: CPDL #63795, edited by James Gibb
+Licence: CPDL copyright licence (https://www.cpdl.org/wiki/index.php/ChoralWiki:CPDL)
+Source: Choral Public Domain Library, https://www.cpdl.org
+Pages: 8
+Notes: Strongest case: long keyboard intro, 80 hidden-staff marks in the XML, extra SA/TB staves appear partway; Capella
