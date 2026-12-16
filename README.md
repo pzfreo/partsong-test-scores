@@ -14,6 +14,16 @@ scores/04-faure-cantique-satb/
   photos/page-01.jpg ...
 ```
 
+## Simulated photos
+
+`./simulate_photos.py` (needs [uv](https://docs.astral.sh/uv/)) renders every page as a phone
+photo into `scores/*/sim/<level>/`: `clean` (flat render, the baseline), `good` and `careless`.
+`--only curl` (or `tilt`, `light`, `shadow`, `blur`, `noise`) applies one effect on its own.
+The images are not committed: the same command makes the same ones again.
+
+These are approximations. Photograph a few printed pages into `photos/` to check that they
+fail in the same way, and remove location data before committing any.
+
 ## The set
 
 | # | Piece | Voicing | Accompaniment | Pages | Why it's here |
